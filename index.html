@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>INDULGE — Home</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Merriweather:wght@300;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="cream-bg">
+
+  <!-- HEADER -->
+  <header class="header-top">
+    <div class="header-top-inner">
+      <div class="title-large">INDULGE</div>
+    </div>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav class="nav-bar">
+    <div class="nav-inner">
+      <div class="nav-links">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="desserts.html" class="nav-link">Desserts</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <div class="nav-cart">🛒</div>
+    </div>
+  </nav>
+
+  <div class="nav-divider"></div>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero-section">
+      <div class="hero-wrap">
+
+        <!-- LEFT TEXT -->
+        <div class="hero-left">
+          <h1 class="hero-welcome">WELCOME TO INDULGE</h1>
+          <p class="hero-sub">DESSERT MAKES THE MOMENT — WE MAKE IT EXTRAORDINARY.</p>
+          <p class="hero-desc">Handmade • Local ingredients • Pickup & delivery</p>
+        </div>
+
+        <!-- CENTER LOGO -->
+        <div class="hero-center">
+          <div class="logo-circle">
+            <img src="assets/img/indulgelogo.png" alt="Indulge Logo">
+          </div>
+        </div>
+
+        <!-- RIGHT HEART SHAPED VIDEO -->
+        <div class="hero-right">
+          <svg viewBox="0 0 250 230" class="heart-svg">
+            <defs>
+              <clipPath id="heartClip">
+                <path d="
+                  M125 220
+                  C10 130, 20 40, 90 40
+                  C120 40, 125 70, 125 70
+                  C125 70, 130 40, 160 40
+                  C230 40, 240 130, 125 220Z
+                " />
+              </clipPath>
+            </defs>
+
+            <foreignObject width="250" height="230" clip-path="url(#heartClip)">
+              <div xmlns="http://www.w3.org/1999/xhtml" class="heart-video-wrapper">
+
+                <video class="hero-heart-video"
+                  src="assets/video/video.mp4"
+                  poster="assets/img/dessert16.png"
+                  muted autoplay loop playsinline>
+                </video>
+
+              </div>
+            </foreignObject>
+          </svg>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BROWN QUOTE BAND -->
+    <section class="brown-band">
+      <div class="brown-band-inner">
+        <div class="band-left">INDULGE</div>
+        <div class="band-quote">"Indulge in a moment worth remembering"</div>
+      </div>
+    </section>
+
+    <!-- SLIDESHOW + REASONS -->
+    <section class="promo-section">
+      <div class="promo-inner">
+
+        <!-- SLIDESHOW -->
+        <div class="promo-left">
+          <img src="assets/img/dessert13.png" id="promo-slide">
+        </div>
+
+        <!-- RIGHT -->
+        <div class="promo-right">
+
+          <div class="quote-box">
+            <div class="quote-title">QUOTE</div>
+            <p class="quote-text">Our desserts are made fresh daily — indulge in something sweet today.</p>
+          </div>
+
+          <ul class="reasons-grid">
+            <li><img src="assets/icons/icon1.png"> Fresh daily</li>
+            <li><img src="assets/icons/icon2.png"> Made by hand</li>
+            <li><img src="assets/icons/icon3.png"> Pickup & delivery</li>
+            <li><img src="assets/icons/icon4.png"> Sustainable jars</li>
+          </ul>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="page-footer">
+      <div class="footer-inner">
+        <img src="assets/img/indulgelogo.png" class="footer-logo">
+        <p>Handmade desserts • Mombasa</p>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- JS -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>

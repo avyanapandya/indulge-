@@ -1,0 +1,204 @@
+/* ------------------------------
+   INDULGE — FINAL STYLE.CSS
+   Full stylesheet for all pages
+--------------------------------*/
+:root{
+  --brown:#5a3426;
+  --cream:#f7efe9;
+  --ivory:#fff7f3;
+  --muted:#6d5a52;
+  --accent:#e7c5b6;
+
+  --container:1100px;
+  --shadow:0 18px 40px rgba(0,0,0,0.06);
+  --soft-shadow:0 10px 24px rgba(0,0,0,0.06);
+  --card-shadow:0 12px 28px rgba(0,0,0,0.05);
+
+  font-family: "Merriweather", Georgia, serif;
+}
+
+/* ------------------------------
+   Reset + base
+--------------------------------*/
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--cream);color:var(--brown);font-family:var(--font-family, "Merriweather", serif);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.container{max-width:var(--container);margin:0 auto;padding:0 20px}
+
+/* ------------------------------
+   Header + nav (two-tier)
+--------------------------------*/
+.header-top{
+  background:var(--brown);
+  color:var(--ivory);
+  height:84px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  box-shadow:var(--shadow);
+}
+.header-top .title-large{
+  font-family:'Playfair Display', serif;
+  font-size:34px;
+  letter-spacing:3px;
+  font-weight:700;
+}
+
+.nav-bar{
+  background:var(--ivory);
+  height:58px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-bottom:4px solid var(--brown);
+}
+.nav-inner{
+  width:100%;
+  max-width:var(--container);
+  margin:0 auto;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+}
+.nav-links{display:flex;gap:28px}
+.nav-link{padding:8px 12px;border-radius:8px;font-weight:700;line-height:1}
+.nav-link.active{background:var(--brown);color:var(--ivory)}
+.nav-cart{position:absolute;right:18px;font-size:20px}
+
+/* thin divider below nav */
+.nav-divider{height:6px;border-top:4px solid var(--brown);background:transparent}
+
+/* ------------------------------
+   HERO / INDEX
+--------------------------------*/
+.hero-section{background:var(--ivory);padding:44px 0 28px}
+.hero-wrap{max-width:var(--container);margin:0 auto;display:grid;grid-template-columns:1fr 180px 320px;gap:20px;align-items:center}
+.hero-left{padding-left:6px}
+.hero-welcome{font-size:20px;margin:0 0 6px;font-weight:700;letter-spacing:0.4px}
+.hero-sub{margin:0 0 8px;font-size:14px;font-weight:700}
+.hero-desc{margin:0;color:var(--muted);font-size:14px}
+
+/* logo center */
+.logo-circle img{width:140px;height:140px;border-radius:50%;object-fit:cover;display:block;margin:0 auto;box-shadow:var(--soft-shadow)}
+
+/* HEART - larger and more heart-shaped */
+.heart-svg{width:300px;height:280px;display:block;margin-left:auto}
+.heart-video-wrapper{width:100%;height:100%;overflow:hidden;border-radius:0}
+.hero-heart-video{width:100%;height:100%;object-fit:cover;display:block}
+
+/* brown quote band */
+.brown-band{background:var(--brown);color:var(--ivory);padding:12px 0}
+.brown-band-inner{max-width:var(--container);margin:0 auto;display:flex;justify-content:center;align-items:center;gap:12px}
+.band-left{font-weight:700}
+.band-quote{font-style:italic;font-size:14px}
+
+/* ------------------------------
+   PROMO / SLIDESHOW + REASONS
+--------------------------------*/
+.promo-section{padding:36px 0}
+.promo-inner{max-width:var(--container);margin:0 auto;display:flex;gap:30px;align-items:flex-start;justify-content:center}
+#promo-slide{width:360px;height:240px;object-fit:cover;border-radius:12px;box-shadow:var(--card-shadow);display:block}
+.quote-box{padding:14px;background:var(--ivory);border-radius:10px;box-shadow:var(--soft-shadow);margin-bottom:16px}
+.quote-title{font-weight:700;color:var(--brown);margin-bottom:8px}
+.quote-text{color:var(--muted);margin:0}
+
+/* reasons */
+.reasons-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.reasons-grid li{display:flex;align-items:center;gap:14px;background:var(--ivory);padding:14px;border-radius:10px;font-weight:700}
+.reasons-grid img{width:36px;height:36px;flex:0 0 36px;object-fit:contain}
+
+/* ------------------------------
+   DESSERTS
+--------------------------------*/
+.desserts-banner{position:relative;padding:60px 0 30px;background:var(--ivory);text-align:center;overflow:visible}
+.desserts-banner h1{margin:0;font-size:32px;font-weight:800}
+.desserts-banner .muted{color:var(--muted);margin-top:6px}
+
+/* peeks */
+.peek-left{position:absolute;left:-36px;top:-36px;width:220px;z-index:6}
+.peek-right{position:absolute;right:-36px;top:-36px;width:240px;z-index:6}
+
+/* menu grid */
+.menu-grid-section{padding:36px 0 60px}
+.menu-grid{max-width:var(--container);margin:0 auto;display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));padding:0 20px}
+.menu-card{background:var(--ivory);border-radius:12px;overflow:hidden;box-shadow:var(--card-shadow);display:flex;flex-direction:column}
+.menu-card img{width:100%;height:200px;object-fit:cover}
+.menu-body{padding:16px}
+.menu-body h3{margin:0;color:var(--brown);font-weight:800;font-size:16px}
+.desc{color:var(--muted);margin-top:8px;font-size:14px}
+
+/* ------------------------------
+   ABOUT
+--------------------------------*/
+/* header area with small gap below heading */
+.about-top{background:var(--ivory);padding:28px 0 6px;text-align:center}
+.about-top h1{margin:0;font-size:30px;font-weight:800;color:var(--brown)}
+
+/* wrapper pushing peek down so it touches the box */
+.about-peek-wrapper{width:100%;display:flex;justify-content:center;margin-top:12px;margin-bottom:-28px;z-index:10;position:relative}
+.about-peek-up{width:260px;display:block;position:relative;z-index:6}
+
+/* story box sits immediately under peek */
+.about-story-section{padding:0 0 36px}
+.about-story-box{max-width:var(--container);margin:0 auto;background:var(--ivory);border-radius:14px;padding:22px 26px;display:flex;gap:22px;align-items:flex-start;box-shadow:var(--card-shadow);position:relative;z-index:5}
+.about-logo{width:120px;height:120px;border-radius:50%;object-fit:cover}
+.about-text-col h2{margin:0;font-size:22px;font-weight:800;color:var(--brown)}
+.about-text-col .desc{color:var(--muted);margin-top:10px;font-size:15px}
+
+/* gallery below - matched heights */
+.about-gallery{max-width:var(--container);margin:22px auto 48px;display:flex;gap:20px;justify-content:center}
+.gallery-photo{width:48%;height:260px;object-fit:cover;border-radius:12px;box-shadow:var(--soft-shadow)}
+
+/* ------------------------------
+   CONTACT
+--------------------------------*/
+.contact-header-section{padding-top:18px}
+.contact-header-section h1{margin:0;text-align:center;font-size:30px;color:var(--brown);font-weight:800}
+.contact-main{padding:34px 0 60px}
+.contact-grid{max-width:var(--container);margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;padding:0 20px}
+.contact-sub{font-size:24px;font-weight:800;margin:0 0 12px}
+.contact-details p{margin:6px 0;color:var(--muted)}
+.contact-photo-box{margin-top:18px}
+.contact-photo-box img{width:100%;max-width:420px;border-radius:16px;object-fit:cover;box-shadow:var(--soft-shadow)}
+/* form */
+.order-form label{display:block;margin-bottom:14px;font-weight:700}
+.order-form input,.order-form textarea{width:100%;margin-top:6px;padding:10px;border-radius:8px;border:1px solid rgba(0,0,0,0.08);background:#fffaf6}
+.btn-primary{background:var(--brown);color:var(--ivory);padding:11px;border-radius:10px;border:0;width:100%;font-weight:700}
+
+/* ------------------------------
+   Footer
+--------------------------------*/
+.page-footer{padding:26px 0}
+.footer-inner{max-width:var(--container);margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 20px}
+.footer-logo{width:60px;height:60px;border-radius:50%;object-fit:cover}
+
+/* ------------------------------
+   Utility classes
+--------------------------------*/
+.center{display:flex;justify-content:center;align-items:center}
+
+/* ------------------------------
+   Responsive
+--------------------------------*/
+@media (max-width: 1000px){
+  .hero-wrap{grid-template-columns:1fr 140px 220px;gap:12px;padding:0 12px}
+  .heart-svg{width:220px;height:200px}
+  #promo-slide{width:320px;height:220px}
+  .promo-inner{flex-direction:column;align-items:center}
+  .menu-grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .contact-grid{grid-template-columns:1fr;gap:20px;padding:0 18px}
+  .about-gallery{flex-direction:column}
+  .gallery-photo{width:100%;height:220px}
+  .peek-left,.peek-right{display:none}
+  .about-peek-wrapper{margin-bottom:-20px}
+}
+
+@media (max-width:600px){
+  .logo-circle img{width:100px;height:100px}
+  .heart-svg{width:160px;height:140px}
+  .hero-welcome{font-size:18px}
+  .about-peek-up{width:200px}
+  .gallery-photo{height:180px}
+  .menu-card img{height:160px}
+}
